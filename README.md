@@ -111,7 +111,6 @@ $$\color{green}{\texttt{ PROGRAMMING}}$$
 
 ---
 
-$\huge{\color{green}{Selected \ projects}}$
 
 | Project | Stack | What it shows |
 |---|---|---|
