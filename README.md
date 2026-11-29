@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hi, I'm perc1017">
+<img src="assets/header.svg" width="100%">
 
 <a href="mailto:perc1017mail@gmail.com"><img src="https://img.shields.io/badge/Gmail-perc1017mail@gmail.com-8fe0a0?style=for-the-badge&logo=gmail&logoColor=black"/></a>
 <a href="https://tryhackme.com/p/perc1017"><img src="https://img.shields.io/badge/TryHackMe-perc1017-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
@@ -108,16 +108,6 @@
 <a href="https://github.com/perc1017/cisco-routing-labs"><img src="assets/p_cisco-routing-labs.svg" width="49%" alt="cisco-routing-labs"/></a>
 </p>
 
-<div align="center"><img src="assets/t_activity.svg" width="100%" alt="GitHub activity"/></div>
-<div align="center"><img src="assets/activity.svg" width="100%" alt="GitHub activity and streak"/></div>
-
-<!--
-Uncomment when you publish your first write-up (retired HTB boxes / THM rooms only):
-
-<div align="center"><img src="assets/t_writeups.svg" width="100%" alt="Write-ups and notes"/></div>
-
-- [Box or room name: what I learned](link)
--->
 
 <div align="center">
 <img src="assets/7cee0a61-07a7-46f8-9025-56db0fc215c6.jpg" alt="fastfetch output in a terminal">
