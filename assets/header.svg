@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280">
+<style>
+.t{font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+.f1{animation:fl 7s ease-in-out infinite;transform-origin:760px 80px}
+.f2{animation:fl 9s ease-in-out infinite reverse;transform-origin:820px 230px}
+@keyframes fl{50%{transform:rotate(12deg) scale(1.06)}}
+.sp{animation:sp 20s linear infinite;transform-origin:850px 170px} @keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<rect width="900" height="280" rx="40" fill="#1c1f1c"/>
+<clipPath id="c"><rect width="900" height="280" rx="40"/></clipPath>
+<g clip-path="url(#c)">
+<path class="f1" d="M680 -10 C 760 -30 900 -10 930 60 C 950 130 850 150 790 120 C 720 100 640 40 680 -10Z" fill="#2f5a3b"/>
+<path class="f2" d="M720 300 C 740 230 810 210 860 240 C 910 270 900 320 860 330 C 800 345 710 340 720 300Z" fill="#4a3a5a"/>
+<g class="sp" opacity="0.8"><circle cx="850" cy="170" r="30" fill="#3a423b"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(0 850 170)"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(45 850 170)"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(90 850 170)"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(135 850 170)"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(180 850 170)"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(225 850 170)"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(270 850 170)"/><rect x="843" y="132" width="14" height="14" rx="3" fill="#3a423b" transform="rotate(315 850 170)"/></g>
+</g>
+<g transform="translate(110 140)">
+<path d="M0 -85 C 30 -95 55 -70 80 -60 C 100 -35 95 -5 85 20 C 70 60 30 85 0 85 C -35 90 -75 60 -85 20 C -95 -15 -80 -55 -50 -70 C -30 -80 -15 -80 0 -85Z" fill="#2f5a3b"/>
+<path d="M0 -62 L 52 -34 L 52 28 C 52 52 20 66 0 74 C -20 66 -52 52 -52 28 L -52 -34Z" fill="#8fe0a0"/>
+<rect x="-20" y="-6" width="40" height="32" rx="7" fill="#2f5a3b"/>
+<path d="M-12 -6 V -16 a12 12 0 0 1 24 0 V -6" fill="none" stroke="#2f5a3b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="0" cy="10" r="5" fill="#8fe0a0"/>
+</g>
+<text class="t" x="240" y="110" font-size="26" fill="#9fb1a2">Hi, I'm</text>
+<text class="t" x="238" y="178" font-size="68" font-weight="700" fill="#e3ebe3">Mihail</text>
+<text class="t" x="240" y="222" font-size="22" fill="#9fb1a2">cybersecurity · ethical hacking · DevSecOps</text>
+<rect class="cur" x="660" y="203" width="3" height="26" fill="#8fe0a0"/>
+</svg>
