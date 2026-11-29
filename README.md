@@ -1,28 +1,15 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Mihail">
+<img src="assets/header.svg" width="100%" alt="Hi, I'm perc1017">
+
+<a href="mailto:perc1017mail@gmail.com"><img src="https://img.shields.io/badge/Gmail-perc1017mail@gmail.com-8fe0a0?style=for-the-badge&logo=gmail&logoColor=black"/></a>
+<a href="https://tryhackme.com/p/perc1017"><img src="https://img.shields.io/badge/TryHackMe-perc1017-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
+<a href="https://www.credly.com/badges/3c011174-8656-478c-9314-fcae51967c44/public_url"><img src="https://img.shields.io/badge/Credly-Verified_Badge-FF6F00?style=for-the-badge&logo=credly&logoColor=white"/></a>
 
 </div>
 
 <div align="center"><img src="assets/t_about.svg" width="100%" alt="About me"/></div>
-
-<table>
-<tr>
-<td width="70%">
-
-I'm into cybersecurity and ethical hacking: uncovering vulnerabilities, hacking boxes, and hardening infrastructure so the same holes stay closed. I practice hands-on with **Metasploit** and **Burp Suite**, build with **Docker, Kubernetes and Ansible**, and I'm on a mission to bridge the gap between development and offensive security.
-
-- 🎯 Self-driven junior growing into **DevSecOps** and **Penetration Testing**
-- 💬 Ask me about: **Ethical Hacking & Pentesting** (Metasploit, Burp Suite), **Vulnerability Assessment** (Nessus, OpenVAS), **Security Operations basics** (log analysis, Cisco CyberOps labs), **Network Architecture & Routing** (CCNA-level networking, Packet Tracer), and automating containerized environments with **Docker & Kubernetes**
-- 📍 Based in: **Ukraine** 🇺🇦
-- 📫 Reach me: [perc1017mail@gmail.com](mailto:perc1017mail@gmail.com)
-
-</td>
-<td width="30%" align="center">
-<img src="assets/3fcb8785-6d1d-4894-824a-df6732d66f75.jpg" alt="Binary-code hacker illustration">
-</td>
-</tr>
-</table>
+<div align="center"><img src="assets/about.svg" width="100%" alt="About me text"/></div>
 
 <div align="center"><img src="assets/t_skills.svg" width="100%" alt="Tech skills and tools"/></div>
 
@@ -113,20 +100,16 @@ I'm into cybersecurity and ethical hacking: uncovering vulnerabilities, hacking 
 
 <div align="center"><img src="assets/t_projects.svg" width="100%" alt="Projects"/></div>
 
-<table align="center">
-<tr>
-<td><a href="https://github.com/perc1017/Wrappers"><img src="assets/p_Wrappers.svg" width="440" alt="Wrappers"/></a></td>
-<td><a href="https://github.com/perc1017/LogHunter-CLI"><img src="assets/p_LogHunter-CLI.svg" width="440" alt="LogHunter-CLI"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/perc1017/ansible-server-hardening"><img src="assets/p_ansible-server-hardening.svg" width="440" alt="ansible-server-hardening"/></a></td>
-<td><a href="https://github.com/perc1017/notebook-app-kubernetes"><img src="assets/p_notebook-app-kubernetes.svg" width="440" alt="notebook-app-kubernetes"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/perc1017/cisco-routing-labs"><img src="assets/p_cisco-routing-labs.svg" width="440" alt="cisco-routing-labs"/></a></td>
-<td></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/perc1017/Wrappers"><img src="assets/p_Wrappers.svg" width="49%" alt="Wrappers"/></a>
+<a href="https://github.com/perc1017/LogHunter-CLI"><img src="assets/p_LogHunter-CLI.svg" width="49%" alt="LogHunter-CLI"/></a>
+<a href="https://github.com/perc1017/ansible-server-hardening"><img src="assets/p_ansible-server-hardening.svg" width="49%" alt="ansible-server-hardening"/></a>
+<a href="https://github.com/perc1017/notebook-app-kubernetes"><img src="assets/p_notebook-app-kubernetes.svg" width="49%" alt="notebook-app-kubernetes"/></a>
+<a href="https://github.com/perc1017/cisco-routing-labs"><img src="assets/p_cisco-routing-labs.svg" width="49%" alt="cisco-routing-labs"/></a>
+</p>
+
+<div align="center"><img src="assets/t_activity.svg" width="100%" alt="GitHub activity"/></div>
+<div align="center"><img src="assets/activity.svg" width="100%" alt="GitHub activity and streak"/></div>
 
 <!--
 Uncomment when you publish your first write-up (retired HTB boxes / THM rooms only):
@@ -135,13 +118,6 @@ Uncomment when you publish your first write-up (retired HTB boxes / THM rooms on
 
 - [Box or room name: what I learned](link)
 -->
-
-<div align="center"><img src="assets/t_contact.svg" width="100%" alt="Contacts"/></div>
-
-<p align="center">
-<a href="mailto:perc1017mail@gmail.com"><img src="https://img.shields.io/badge/Gmail-perc1017mail@gmail.com-8fe0a0?style=for-the-badge&logo=gmail&logoColor=black"/></a>
-<a href="https://tryhackme.com/p/perc1017"><img src="https://img.shields.io/badge/TryHackMe-perc1017-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
-</p>
 
 <div align="center">
 <img src="assets/7cee0a61-07a7-46f8-9025-56db0fc215c6.jpg" alt="fastfetch output in a terminal">
